@@ -35,6 +35,7 @@ Essential official government entry portals, tourism boards, digital customs sys
 - [Philippine Department of Tourism (DOT)](https://philippinetourismusa.com/) - Official national tourism portal featuring regional highlights, accredited establishments, and cultural guides.
 - [eTravel Registration System](https://etravel.gov.ph/) - Official mandatory digital data collection platform required for all arriving and departing passengers (must be completed within 72 hours prior to arrival).
 - [PAGASA Weather (Philippine Atmospheric, Geophysical and Astronomical Services Administration)](https://www.pagasa.dost.com.ph/) - Official national meteorological agency tracking tropical cyclones, severe weather advisories, and regional forecasts.
+- [IMBA Wallet](https://imbawallet.com/) — Instant Philippines and 150+ country QR travel eSIMs plus 3-D Secure virtual Visa/Mastercard cards (Apple Pay & Google Pay) funded with USDT, TON, or BTC.
 
 ## Transportation & Ferries
 
