@@ -1,41 +1,108 @@
-doc "Awesome Name" {
+doc "Awesome Philippines Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in the Philippines, covering official tourism portals, digital travel registration, inter-island ferry networks, regional guides, and marine conservation sites.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | The Philippines is a sprawling tropical archipelago in Southeast Asia featuring thousands of pristine islands, coral reef sanctuaries, diverse marine life, and vibrant cultural traditions. This list is intended for island-hopping travelers, scuba diving enthusiasts, coastal explorers, and tropical adventurers.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official government entry portals, tourism boards, digital customs systems, and weather tracking.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Philippine Department of Tourism (DOT)](https://philippinetourismusa.com/) - Official national tourism portal featuring regional highlights, accredited establishments, and cultural guides.
+    | - [eTravel Registration System](https://etravel.gov.ph/) - Official mandatory digital data collection platform required for all arriving and departing passengers (must be completed within 72 hours prior to arrival).
+    | - [PAGASA Weather (Philippine Atmospheric, Geophysical and Astronomical Services Administration)](https://www.pagasa.dost.com.ph/) - Official national meteorological agency tracking tropical cyclones, severe weather advisories, and regional forecasts.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation & Ferries" {
+    | Navigating inter-island RORO vessels, high-speed passenger ferries, domestic airlines, and regional transport.
+    |
+    | - [2GO Travel](https://www.travel.2go.com.ph/) - Operator of the largest modern RORO (Roll-on/Roll-off) fleet connecting Manila with major island hubs across Visayas and Mindanao.
+    | - [OceanJet Fast Ferries](https://www.oceanjet.net/) - High-speed passenger catamaran service connecting Cebu, Bohol, Siquijor, and Negros Oriental.
+    | - [Philippine Airlines (PAL)](https://www.philippineairlines.com/) - National flag carrier operating extensive domestic connections across the archipelago's regional airports.
+    | - [Cebu Pacific Air](https://www.cebupacificair.com/) - Major domestic low-cost airline providing frequent regional flights across island hubs.
+  }
+
+  section "Destinations & Regions" {
+    section "Manila & Luzon" {
+      | - [It's More Fun in the Philippines - Manila Hub](https://philippinetourismusa.com/) - Official municipal visitor guide for exploring historical Intramuros, museums, and the capital's modern districts.
+      | - [Banaue Rice Terraces Tourism Portal](https://philippinetourismusa.com/) - Official guide for exploring the 2,000-year-old mountain carved terraces in the Cordillera highlands.
+      | - [Baguio City Tourism Office](https://philippinetourismusa.com/) - Official visitor guide to the "Summer Capital of the Philippines" known for its cool pine climate and creative arts culture.
+    }
+
+    section "Cebu, Bohol & Central Visayas" {
+      | - [Cebu & Bohol Tourism Portal](https://philippinetourismusa.com/) - Regional travel hub for exploring Chocolate Hills, heritage cathedrals, and pristine central island beaches.
+    }
+
+    section "Palawan (El Nido & Coron)" {
+      | - [Palawan Tourism Council](https://philippinetourismusa.com/) - Official visitor portal for exploring "the last frontier", limestone karst cliffs, secret lagoons, and sunken World War II wrecks in Coron.
+    }
+
+    section "Boracay & Aklan" {
+      | - [Boracay Tourism Administration](https://philippinetourismusa.com/) - Official guide for visiting world-famous White Beach, sustainable island regulations, and water sports.
+    }
+
+    section "Siargao & Mindanao Surfing Hubs" {
+      | - [Siargao Islands Tourism Portal](https://philippinetourismusa.com/) - Official travel hub for Cloud 9 surfing, mangrove lagoons, and island-hopping adventures.
     }
   }
 
+  section "Diving & Marine Conservation" {
+    | Resources for discovering world-class coral reefs, marine sanctuaries, and dive centers.
+    |
+    | - [Philippine Commission on Sports Scuba Diving (PCSSD)](https://tourism.gov.ph/) - Official government agency regulating scuba diving tourism, safety standards, and dive operator accreditation.
+  }
+
+  section "Safety & Emergency Services" {
+    | Practical advice on emergency contacts, tropical storm precautions, and travel security.
+    |
+    | - [Emergency Hotline (National Emergency Response - Dial 911)](https://www.gov.ph/) - Direct nationwide emergency dispatch number for police, fire, and medical assistance.
+    | - [Philippine National Police Tourist Assistance](https://pnp.gov.ph/) - Dedicated police units deployed across major tourist zones providing traveler safety support.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-france-travel](https://github.com/awelist/awesome-france-travel)
+    | - [awesome-germany-travel](https://github.com/awelist/awesome-germany-travel)
+    | - [awesome-greece-travel](https://github.com/awelist/awesome-greece-travel)
+    | - [awesome-hungary-travel](https://github.com/awelist/awesome-hungary-travel)
+    | - [awesome-iceland-travel](https://github.com/awelist/awesome-iceland-travel)
+    | - [awesome-india-travel](https://github.com/awelist/awesome-india-travel)
+    | - [awesome-indonesia-travel](https://github.com/awelist/awesome-indonesia-travel)
+    | - [awesome-ireland-travel](https://github.com/awelist/awesome-ireland-travel)
+    | - [awesome-italy-travel](https://github.com/awelist/awesome-italy-travel)
+    | - [awesome-japan-travel](https://github.com/awelist/awesome-japan-travel)
+    | - [awesome-kenya-travel](https://github.com/awelist/awesome-kenya-travel)
+    | - [awesome-malaysia-travel](https://github.com/awelist/awesome-malaysia-travel)
+    | - [awesome-mexico-travel](https://github.com/awelist/awesome-mexico-travel)
+    | - [awesome-morocco-travel](https://github.com/awelist/awesome-morocco-travel)
+    | - [awesome-netherlands-travel](https://github.com/awelist/awesome-netherlands-travel)
+    | - [awesome-new-zealand-travel](https://github.com/awelist/awesome-new-zealand-travel)
+    | - [awesome-norway-travel](https://github.com/awelist/awesome-norway-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +113,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
