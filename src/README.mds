@@ -5,12 +5,11 @@ doc "Awesome Philippines Travel" {
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
-    custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
+    custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists"),
+    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ")
   ]
   toc = auto
 
-  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-  |
   | > A curated list of resources for traveling in the Philippines, covering official tourism portals, digital travel registration, inter-island ferry networks, regional guides, and marine conservation sites.
   |
   | The Philippines is a sprawling tropical archipelago in Southeast Asia featuring thousands of pristine islands, coral reef sanctuaries, diverse marine life, and vibrant cultural traditions. This list is intended for island-hopping travelers, scuba diving enthusiasts, coastal explorers, and tropical adventurers.
